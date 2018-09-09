@@ -1,10 +1,11 @@
-Welcome to BizX - Business Transformed
+**Welcome to BizX - Business Transformed**
 
-Link to prototype: https://xd.adobe.com/view/0d95cb3d-648d-4d1e-42a4-3025ababfe94-7ba4/
+**Link to prototype:** https://xd.adobe.com/view/0d95cb3d-648d-4d1e-42a4-3025ababfe94-7ba4/
 
-Link to proof of concept: 
+**Link to proof of concept: **
 
-Project description:
+**Project description:**
+
 Unlocking the value in open data and using it to drive social and economic value by helping entrepreneurs, start-ups and businesses start, grow, employ and thrive!
 Access to freely available open data is key to entrepreneurs and small business owners overcoming the frustrations of an ever more competitive market. This issue is particularly close to our hearts as more jobs are outsourced offshore and unemployment rates rise, we want to help people find alternate ways of working and open new pathways for self-employment in the ACT, and across Australia. 
 Our product is based on the below hypotheses: 
