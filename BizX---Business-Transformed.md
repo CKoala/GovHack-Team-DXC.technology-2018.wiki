@@ -4,6 +4,8 @@
 
 **Link to proof of concept:** https://bizx-by-team-dxc.firebaseapp.com/
 
+**Link to video:** https://bizx-by-team-dxc.firebaseapp.com/
+
 **Project description:**
 
 Unlocking the value in open data and using it to drive social and economic value by helping entrepreneurs, start-ups and businesses start, grow, employ and thrive!
