@@ -4,7 +4,7 @@
 
 **Link to proof of concept:** https://bizx-by-team-dxc.firebaseapp.com/
 
-**Link to video:** TBC
+**Link to video:** https://youtu.be/4pxcjumhF50
 
 **Project description:**
 
